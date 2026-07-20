@@ -1,0 +1,58 @@
+[
+ {
+  "id": "00035656_e553af1121254fc1a8f98a85_step_001_step",
+  "part": "part.obj",
+  "aux": [
+   {
+    "file": "aux0.obj",
+    "dir": [
+     -1.0,
+     0.0001,
+     -0.0003
+    ]
+   }
+  ]
+ },
+ {
+  "id": "00036460_69d100c0eaa44b92b6596cb7_step_004_step",
+  "part": "part.obj",
+  "aux": [
+   {
+    "file": "aux0.obj",
+    "dir": [
+     -0.9988,
+     -0.0065,
+     0.049
+    ]
+   }
+  ]
+ },
+ {
+  "id": "00087079_76b9e024882797f98d57c1b7_step_000_step",
+  "part": "part.obj",
+  "aux": [
+   {
+    "file": "aux0.obj",
+    "dir": [
+     0.9999,
+     -0.0101,
+     -0.002
+    ]
+   }
+  ]
+ },
+ {
+  "id": "00410675_586540d9cec3fd1081e97774_step_000_step",
+  "part": "part.obj",
+  "aux": [
+   {
+    "file": "aux0.obj",
+    "dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  ]
+ }
+]
