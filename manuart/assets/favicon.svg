@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_4" x="0px" y="0px" viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve">
   <title>ManuArt mechanical arm</title>
-  <desc>Noto Emoji mechanical arm, Copyright Google LLC, Apache License 2.0. Source: https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f9be.svg. Modified blue and lavender panel fills; original geometry and shading retained.</desc>
+  <desc>Noto Emoji mechanical arm, Copyright Google LLC, Apache License 2.0. Source: https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f9be.svg. Modified blue panel fills; original geometry and shading retained.</desc>
   <g>
     <path style="fill:#D3CAC3;" d="M69.19,71.88c-19.34-0.75-25.48,11.45-32.74,16.57c-5.57,3.93-14.76,3.28-14.76,3.28   c-6.98,1.2-11.57,5.04-11.57,11.94c0,6.55,3.53,12.91,12.93,12.91l63.22-2.2C86.27,114.38,88.85,72.64,69.19,71.88z" />
     <g>
@@ -55,7 +55,7 @@
       <path style="fill:#466B7D;" d="M57.25,22.24c1.38-3.39,2.68-3.27,4.19-2.84c1.54,0.44,2.57,2.24,1.38,4.89l-2.05,6.11l6.88-2.1    l2.88,2.99l1.65,3.62c0,0-6.4,2.36-10.42,2.52s-6.23-3.14-6.23-3.14l-2.82-1.3C52.72,32.99,56.83,23.29,57.25,22.24z" />
       <path style="fill:#6D94A5;" d="M64.23,13.41c0.12-2.62,0.26-5.99,0.26-6.06l-0.06-0.02c-0.4-0.08-3.03-0.59-6.42-0.98    c-3.92-0.45-6.04,0.24-7.96,2.45L38.9,20.09c-3.13,3.9-0.64,9.19-0.64,9.19l14.1,2.44c0,0,8.82-11.54,11.13-14.57    C63.62,16.52,63.91,15.04,64.23,13.41z" />
       <path style="fill:#D3CAC3;" d="M38.26,29.28c0,0-2.48-5.29,0.64-9.19L50.06,8.79c1.91-2.21,4.04-2.9,7.96-2.45    c3.68,0.43,6.47,0.99,6.47,0.99s-0.35,8.92-0.45,9.08c-0.11,0.16-11.68,15.3-11.68,15.3L38.26,29.28z" />
-      <polygon style="fill:#B47AFF;" points="45.97,22.63 60.56,7.93 62.21,19.27 53.41,30.4 48.49,25.64   " />
+      <polygon style="fill:#38B6F5;" points="45.97,22.63 60.56,7.93 62.21,19.27 53.41,30.4 48.49,25.64   " />
       <path style="fill:#38B6F5;" d="M68.4,11.42c-0.81-2.65-1.68-3.47-3.91-4.08c-4.32-1.19-7.45,3.49-4.81,8.23    c2.87,5.16,7,13.66,7,13.66l6.36,5.09c0.92-0.34,1.97-1.95,1.19-4.57L68.4,11.42z" />
       <path style="fill:#466B7D;" d="M67.33,9.54c-0.12-0.11-0.03-0.76-0.95-1.42c-0.56-0.4-1.24-0.61-1.9-0.79    c-4.32-1.19-7.45,3.49-4.81,8.23c2.34,4.21,6.89,13.56,6.89,13.56s0.68,2.4,1.12,2.52c0.54,0.14,1.11-0.2,1.39-0.68    c0.28-0.48,0.08-0.95,0.05-1.5c0,0-6.37-13.02-7-14.21S66.34,8.64,67.33,9.54z" />
       <g>
