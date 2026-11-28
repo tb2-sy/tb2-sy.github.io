@@ -1,16 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <title>ManuArt</title>
-  <rect width="32" height="32" rx="7" fill="#fafaf8"/>
-  <path d="M6 25V7L16 18L26 7V25" fill="none" stroke="#65727c" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="none" stroke-width="3.6" stroke-linecap="round">
-    <path d="M6 25V7" stroke="#B3CDE3"/>
-    <path d="M6 7L16 18" stroke="#FBB4AE"/>
-    <path d="M16 18L26 7" stroke="#CADCC5"/>
-    <path d="M26 7V25" stroke="#D8CAE5"/>
-  </g>
-  <g fill="#fafaf8" stroke="#65727c" stroke-width="1.5">
-    <circle cx="6" cy="7" r="2.4"/>
-    <circle cx="16" cy="18" r="2.4"/>
-    <circle cx="26" cy="7" r="2.4"/>
+  <title>ManuArt mechanical arm</title>
+  <g stroke="#596571" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 22L14 20Q17 16 22 17Q27 17 29 22L28 28H10Z" fill="#B3CDE3"/>
+    <path d="M5 25L7 13Q7 10 10 9L15 11L12 25Z" fill="#FED9A6"/>
+    <path d="M8 11L7 6Q7 4 9 4H16Q18 4 18 6V9Q18 11 15 12L12 11Z" fill="#CADCC5"/>
+    <path d="M10 4V7M13 4V7M16 4V7M12 9H17" fill="none" stroke-width="1.1"/>
+    <circle cx="8.5" cy="25" r="3.4" fill="#D8CAE5"/>
+    <circle cx="22" cy="22" r="3.1" fill="#D8CAE5"/>
+    <path d="M9 15L8 20M15 24H18" fill="none" stroke-width="1.2"/>
   </g>
 </svg>
