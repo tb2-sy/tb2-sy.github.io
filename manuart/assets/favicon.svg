@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_4" x="0px" y="0px" viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve">
   <title>ManuArt mechanical arm</title>
-  <desc>Noto Emoji mechanical arm, Copyright Google LLC, Apache License 2.0. Source: https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f9be.svg. Modified blue, pink and lavender panel fills; original geometry and shading retained.</desc>
+  <desc>Noto Emoji mechanical arm, Copyright Google LLC, Apache License 2.0. Source: https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f9be.svg. Modified blue and lavender panel fills; original geometry and shading retained.</desc>
   <g>
     <path style="fill:#D3CAC3;" d="M69.19,71.88c-19.34-0.75-25.48,11.45-32.74,16.57c-5.57,3.93-14.76,3.28-14.76,3.28   c-6.98,1.2-11.57,5.04-11.57,11.94c0,6.55,3.53,12.91,12.93,12.91l63.22-2.2C86.27,114.38,88.85,72.64,69.19,71.88z" />
     <g>
-      <path style="fill:#FF78B5;" d="M9.96,84.32l19.91-50.01l13.81,5.3c0,0-4.6,24.51-5.13,30.6c-0.53,6.09,5.13,20.37,3.95,32.98    c-1.32,14.13-6.89,17.83-17.52,19.04c-7.44,0.85-15.83-2.52-18.16-6.79C3.38,109.14,2.39,101.26,9.96,84.32z" />
+      <path style="fill:#38B6F5;" d="M9.96,84.32l19.91-50.01l13.81,5.3c0,0-4.6,24.51-5.13,30.6c-0.53,6.09,5.13,20.37,3.95,32.98    c-1.32,14.13-6.89,17.83-17.52,19.04c-7.44,0.85-15.83-2.52-18.16-6.79C3.38,109.14,2.39,101.26,9.96,84.32z" />
       <path style="fill:#466B7D;" d="M28.43,37.83c0.77-0.05,1.92-0.37,3.97,2.11c1.52,1.84,4.92,4.98,8.9,5.19    c0.69-3.36,1.19-5.71,1.19-5.71l-12.63-5.1L28.43,37.83z" />
     </g>
     <g>
