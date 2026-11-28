@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>ManuArt</title>
+  <rect width="32" height="32" rx="7" fill="#fafaf8"/>
+  <path d="M6 25V7L16 18L26 7V25" fill="none" stroke="#285e68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 7L16 18L26 7" fill="none" stroke="#5d9693" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fafaf8" stroke="#285e68" stroke-width="1.7">
+    <circle cx="6" cy="7" r="2.4"/>
+    <circle cx="16" cy="18" r="2.4"/>
+    <circle cx="26" cy="7" r="2.4"/>
+  </g>
+</svg>
