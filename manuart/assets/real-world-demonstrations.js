@@ -1,0 +1,1 @@
+window.MANUART_LOCAL_DATA["assets/real-world-demonstrations.vtt"]="WEBVTT\n\n00:00.200 --> 00:10.120\nArticulated objects must move and perform useful tasks.\nOur goal is to generate designs that can be manufactured and used in the real world.\n";

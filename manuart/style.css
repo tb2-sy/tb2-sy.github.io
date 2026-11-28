@@ -1,0 +1,97 @@
+/* Base, hero and section styles are kept in template/. This file
+   contains only ManuArt media adapters, accessibility and viewer UI. */
+html{scroll-behavior:smooth}button,input{font:inherit}button{cursor:pointer}[hidden]{display:none!important}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--vda-accent);outline-offset:3px}.skip-link{position:absolute;top:-80px;left:16px;z-index:20;padding:12px;background:var(--vda-bg);color:var(--vda-fg)}.skip-link:focus{top:16px}
+.result-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:var(--vda-radius);background:#dddcd9;border:1px solid var(--vda-card-border);box-shadow:0 1px 2px #1010140f,0 12px 34px #10101417}.result-stage>img{width:100%;height:100%;object-fit:contain;display:block}.result-stage>iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#dddcd9}.result-stage>button{position:absolute;bottom:10px;left:10px;z-index:2;border:1px solid #ffffff50;border-radius:50%;background:#10101480;color:white;width:30px;height:30px;font-size:12px}.structure-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#dddcd9}.vda-hero__scene #scene-live{position:absolute;inset:0;background:#dddcd9}#scene-live iframe{width:100%;height:100%;border:0;display:block}.vda-hero__code-scroll{overflow:auto;mask-image:none;-webkit-mask-image:none}.vda-hero__code pre{padding:16px;font-size:.72rem;line-height:1.72;white-space:pre-wrap;word-break:break-word}.vda-hero__code .json-key{color:#8fd4ff}.vda-hero__code .json-value{color:#a5e8b4}.full-controls{justify-content:center;font-size:.78rem}.manu-gallery-card{border:0;background:transparent;padding:0;text-align:left;color:inherit;font:inherit;width:100%}.manu-gallery-card .vda-gallery__media{--cols:2}.manu-gallery-card img{width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:12px;display:block;background:#e7e6e2}.manu-gallery-card img.reference{object-fit:cover}.manu-gallery-card .vda-media__label{margin-top:0}.manu-gallery-card:hover .vda-gallery__caption{color:var(--vda-accent)}.manu-gallery-card strong{font-weight:550;color:var(--vda-fg)}.manu-gallery-card .view-arrow{float:right}.viewer-bar{display:flex;align-items:center;justify-content:space-between;padding:16px 20px}.viewer-bar h2{font-size:18px;margin:0}.viewer-bar p{font-size:11px;color:var(--vda-muted);margin:5px 0 0}.viewer-bar button{border:1px solid var(--vda-border);border-radius:50%;width:32px;height:32px;background:none}.viewer-footer{margin:0;padding:10px 20px;font-size:12px;text-align:right}.viewer-footer a{color:var(--vda-muted)}dialog{padding:0;width:min(1220px,94vw);max-width:none;max-height:94svh;border:1px solid var(--vda-border);border-radius:16px;background:var(--vda-bg);color:var(--vda-fg)}dialog::backdrop{background:#101014aa;backdrop-filter:blur(5px)}#viewer-container iframe{width:100%;height:70svh;display:block;border:0}.vda-hero__lede{visibility:visible}.vda-hero:not(.is-arrival) .vda-hero__lede{visibility:hidden}.vda-hero__beat:empty{visibility:hidden}
+@media(max-width:1080px){.vda-hero__nav{flex-wrap:wrap}.vda-hero__nav .vda-btn{font-size:.82rem;padding:9px 13px}.vda-hero__next{min-width:0}}
+@media(max-width:820px){.vda-hero__scroller{height:auto}.vda-hero__stage{height:auto;min-height:100svh;grid-template-rows:auto auto auto;gap:32px;padding-top:32px;padding-bottom:32px}.vda-hero__cards{container-type:normal}.vda-hero__stack{max-width:none}.vda-hero__foot{gap:18px}.vda-hero__scene{min-height:0}.vda-hero__sim{display:none}.vda-hero.is-interactive .vda-hero__sim{display:flex}.vda-gallery__grid{grid-template-columns:1fr}.vda-hero__caption{font-size:.62rem;left:10px;right:10px;bottom:10px;padding:8px 10px}.vda-hero__rail{left:-14px}.vda-hero__rail button{width:6px;height:6px}.vda-hero__byline .vda-actions{gap:6px}.vda-hero__byline .vda-btn{font-size:.8rem;padding:7px 12px}.vda-shell{padding:0 20px}.vda-hero__lede{font-size:1.15rem}.vda-hero__foot{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Square reference media is letterboxed inside the template’s 16:9 card. */
+.vda-hero__photo{object-fit:contain;background:#d1d1d1}
+
+/* Softer studio surfaces for the hero; the reference photo stays unchanged. */
+.vda-hero{background:radial-gradient(ellipse 70% 55% at 50% 48%,#efede9 0%,#f7f6f3 48%,var(--vda-bg) 85%)}
+.vda-hero__scene,.result-stage{border:1px solid rgba(69,59,47,.09);box-shadow:0 2px 5px rgba(43,33,22,.025),0 18px 42px -18px rgba(43,33,22,.18),0 1px 0 rgba(255,255,255,.75) inset}
+.result-stage,.structure-preview,.vda-hero__scene #scene-live,.result-stage>iframe{background:radial-gradient(ellipse at 48% 28%,#faf9f6 0%,#f0eeea 46%,#e2ded7 100%)}
+.vda-hero__caption{background:rgba(255,253,249,.83);border:1px solid rgba(255,255,255,.78);color:#4e4942;box-shadow:0 4px 18px rgba(41,33,24,.06);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.vda-hero__caption b{color:#8b8176}
+.result-stage>button{background:rgba(255,253,249,.82);border:1px solid rgba(255,255,255,.78);color:#62584e;backdrop-filter:blur(12px);box-shadow:0 2px 8px rgba(41,33,24,.05)}
+.result-stage>button:hover{background:#fffdf9;color:#262321}
+
+.vda-hero__scene{background:#d1d1d1}
+
+/* Match the reference's continuous input -> geometry -> motion sequence. */
+.vda-hero__masthead .vda-display{font-size:clamp(28px,calc(28px + var(--mast-open,1)*2vw),56px);line-height:.98;letter-spacing:-.045em}
+#hero-photo{z-index:2;pointer-events:none}
+#scene-live{z-index:1;opacity:var(--canvas-opacity,0)}
+#input-caption{z-index:3}
+.vda-hero__code-scroll{overflow:hidden;mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent)}
+.vda-hero__code pre{padding:18px 0;white-space:pre;word-break:normal;transform:translateY(var(--code-scroll,0px));transition:transform var(--vda-slow) var(--vda-ease)}
+.vda-hero__code .ln{min-height:1.72em;white-space:pre}
+@media(max-width:820px){.vda-hero__masthead .vda-display{font-size:clamp(24px,calc(24px + var(--mast-open,1)*4.5vw),44px)}}
+
+/* Keep the photo/canvas layers inside the left card, below the code overlay. */
+.vda-hero__scene{isolation:isolate}
+
+/* Use the paper's paired transparent reference and generated-asset renders. */
+.vda-hero__photo{background:radial-gradient(ellipse at 48% 28%,#faf9f6 0%,#f0eeea 46%,#e2ded7 100%);padding:18px 0 28px}
+.result-stage>.paper-result{position:absolute;inset:0;z-index:1;object-fit:contain;padding:18px 0 28px;background:radial-gradient(ellipse at 48% 28%,#faf9f6 0%,#f0eeea 46%,#e2ded7 100%);pointer-events:none}
+.result-stage.is-live>.paper-result{visibility:hidden}
+.manu-gallery-card img.reference-cutout{object-fit:contain;padding:10px;background:#e7e6e2}
+
+/* The arrival preview plays only after a click, with a full-cover play target. */
+#arrival-play{inset:0;width:100%;height:100%;border:0;border-radius:inherit;background:transparent;box-shadow:none;backdrop-filter:none;display:grid;place-items:center;color:#fff}
+#arrival-play .arrival-play-icon{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:rgba(22,22,26,.68);border:1px solid rgba(255,255,255,.5);box-shadow:0 4px 20px #0002;font-size:23px;line-height:1;padding-left:3px;transition:background .18s,transform .18s}
+#arrival-play:hover .arrival-play-icon,#arrival-play:focus-visible .arrival-play-icon{background:rgba(22,22,26,.88);transform:scale(1.06)}
+.result-stage.is-playing #arrival-play{inset:auto auto 12px 12px;width:36px;height:36px;border-radius:50%}
+.result-stage.is-playing #arrival-play .arrival-play-icon{width:36px;height:36px;padding:0;font-size:14px}
+@media(prefers-reduced-motion:reduce){#arrival-play .arrival-play-icon{transition:none}}
+
+/* Second-scene footage from the supplied project video, in its original layout. */
+.physical-demo{margin:0}
+.physical-demo__player{position:relative;overflow:hidden;border:1px solid var(--vda-border);border-radius:var(--vda-radius);background:#fff}
+.physical-demo video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#fff}
+.physical-demo__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:68px;height:68px;border:1px solid #ffffff80;border-radius:50%;background:#16161acc;color:#fff;box-shadow:0 4px 20px #0002;font-size:24px;padding-left:5px}
+.physical-demo__play:hover{background:#16161a}
+.physical-demo figcaption{margin-top:12px;color:var(--vda-muted);font-size:.82rem;line-height:1.6;text-align:center}
+
+/* Original paper results: retain image detail while labels reflow on mobile. */
+.results-links{margin-top:24px}
+.paper-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 16px}
+.paper-gallery__item{margin:0;min-width:0;text-align:center}
+.paper-gallery__item img,.paper-gallery__item video{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:10px}
+.paper-gallery__item figcaption{margin-top:10px;font-size:.79rem;line-height:1.45;color:var(--vda-fg)}
+.paper-comparison{margin:0}
+.paper-comparison>a{display:block;cursor:zoom-in}
+.paper-comparison img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--vda-border);border-radius:12px;padding:12px}
+.paper-comparison figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font-size:.82rem;line-height:1.6;color:var(--vda-muted)}
+.paper-comparison figcaption a{color:var(--vda-accent)}
+@media(max-width:1080px){.paper-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}}
+@media(max-width:600px){.paper-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.paper-comparison img{padding:4px}.paper-gallery__item figcaption{font-size:.8rem}}
+
+/* The hero displays its paused live scene before playback, with no image swap. */
+#arrival-play:disabled{visibility:hidden;pointer-events:none}
+
+/* Restored interactive gallery follows the original paired reference/result cards. */
+.manu-gallery-card .vda-gallery__caption{display:block}
+#interactive-viewer .viewer-bar{position:sticky;top:0;background:var(--vda-bg);z-index:1}
+#interactive-viewer #viewer-container iframe{height:min(72svh,720px)}
+
+/* Each paper result links directly to its matching interactive card. */
+.paper-gallery__link{display:block;min-width:0;color:inherit;text-decoration:none;border-radius:10px}
+.paper-gallery__link:hover figcaption{color:var(--vda-accent)}
+.paper-gallery__link:focus-visible{outline:2px solid var(--vda-accent);outline-offset:6px}
+.manu-gallery-card[id]{scroll-margin-block:36px;border-radius:12px}
+.manu-gallery-card:focus-visible{outline:2px solid var(--vda-accent);outline-offset:8px}
+
+/* The animated case cards are the entry to the hidden collection. */
+#interactive-results[hidden]{display:none}
+
+/* The selected result stays in the page, above the rotating previews. */
+.inline-viewer{margin:0 0 32px;border:1px solid var(--vda-border);border-radius:12px;overflow:hidden;background:#f3f5f6;scroll-margin-top:24px}
+.inline-viewer .viewer-bar{background:var(--vda-bg);border-bottom:1px solid var(--vda-border)}
+.inline-viewer .viewer-bar h3{font-size:18px;font-weight:550;margin:0}
+.inline-viewer #viewer-container{min-height:640px}
+.inline-viewer #viewer-container iframe{width:100%;height:640px;display:block;border:0}
+.paper-gallery__link[aria-current="true"] figcaption{font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+@media(max-width:600px){.inline-viewer{margin-bottom:24px}.inline-viewer .viewer-bar{padding:14px 16px}}

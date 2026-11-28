@@ -1,0 +1,1 @@
+window.MANUART_LOCAL_DATA["assets/gallery-viewer/N111-couplings.json"]={"spec":{"driven":[{"joint":"record_turn","tree":["neg",["name","spool_turn"]]}],"parameters":{"tube_tail_width_mm":70.0,"record_diameter_mm":88.0,"tube_tail_thickness_mm":2.0,"wall_mm":4.0,"running_gap_mm":0.25,"crank_radius_mm":18.0}},"source_units":"mm/radians"};
