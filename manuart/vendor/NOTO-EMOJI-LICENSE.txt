@@ -2,7 +2,7 @@ Noto Emoji mechanical-arm artwork
 Copyright Google LLC
 Source: https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f9be.svg
 License: Apache License, Version 2.0
-Modifications: blue panel fills from the ManuArt gallery palette; original geometry, shadows and joint details retained.
+Modifications: blue panel fills (#1E90FF); original geometry, shadows and joint details retained.
 
 
                                  Apache License
